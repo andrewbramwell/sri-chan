@@ -147,8 +147,58 @@ document.addEventListener('DOMContentLoaded', function () {
     //      Set your cookies here
     // }
 });
-                                
+
 </script>
+
+        <!-- Gift Voucher Popup - shown once per browser session -->
+        <div id="voucher-popup" role="dialog" aria-modal="true" aria-label="Gift vouchers" hidden>
+            <div class="vp-overlay" data-vp-close></div>
+            <div class="vp-box">
+                <button class="vp-close" type="button" aria-label="Close" data-vp-close>
+                    <img loading="lazy" decoding="async" src="/assets/svgs/cookie-close.svg" alt="" width="16" height="16">
+                </button>
+                <a class="vp-link" href="https://srichanthaimassage.enjovia.com/" target="_blank" rel="noopener">
+                    <img class="vp-img" loading="lazy" decoding="async" src="/assets/images/sri-chan-voucher.webp" alt="Sri Chan Thai Massage gift vouchers" width="1264" height="1264">
+                </a>
+                <a class="vp-button" href="https://srichanthaimassage.enjovia.com/" target="_blank" rel="noopener">Buy a Gift Voucher</a>
+            </div>
+        </div>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const popup = document.getElementById('voucher-popup');
+            if (!popup) return;
+
+            let seen = false;
+            try { seen = sessionStorage.getItem('voucherPopupSeen') === 'true'; } catch (e) {}
+            if (seen) return;
+
+            function closePopup() {
+                popup.classList.remove('vp-show');
+                try { sessionStorage.setItem('voucherPopupSeen', 'true'); } catch (e) {}
+                setTimeout(function () { popup.hidden = true; }, 300);
+                document.removeEventListener('keydown', onKey);
+            }
+
+            function onKey(e) {
+                if (e.key === 'Escape') closePopup();
+            }
+
+            popup.querySelectorAll('[data-vp-close]').forEach(function (el) {
+                el.addEventListener('click', closePopup);
+            });
+            popup.querySelectorAll('.vp-link, .vp-button').forEach(function (el) {
+                el.addEventListener('click', closePopup);
+            });
+
+            setTimeout(function () {
+                popup.hidden = false;
+                requestAnimationFrame(function () { popup.classList.add('vp-show'); });
+                document.addEventListener('keydown', onKey);
+                popup.querySelector('.vp-close').focus();
+            }, 3000);
+        });
+        </script>
 
     </body>
 </html>

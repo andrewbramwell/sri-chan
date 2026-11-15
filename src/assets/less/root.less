@@ -2272,3 +2272,123 @@ html {
 
 
                                 
+
+/*-- -------------------------- -->
+<---    Gift Voucher Popup      -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #voucher-popup {
+        position: fixed;
+        inset: 0;
+        z-index: 1500;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: (16/16rem);
+        opacity: 0;
+        transition: opacity 0.3s;
+
+        &[hidden] {
+            display: none;
+        }
+
+        &.vp-show {
+            opacity: 1;
+
+            .vp-box {
+                transform: translateY(0);
+            }
+        }
+
+        .vp-overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.6);
+            cursor: pointer;
+        }
+
+        .vp-box {
+            width: 100%;
+            max-width: (480/16rem);
+            max-height: calc(100vh - 2rem);
+            overflow: auto;
+            padding: (16/16rem);
+            background-color: #F8F5F1;
+            border-radius: (16/16rem);
+            box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 40px 0px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: (16/16rem);
+            position: relative;
+            transform: translateY(2rem);
+            transition: transform 0.3s;
+        }
+
+        .vp-close {
+            width: (36/16rem);
+            height: (36/16rem);
+            padding: 0;
+            background-color: #fff;
+            border: none;
+            border-radius: 50%;
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 8px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            top: (24/16rem);
+            right: (24/16rem);
+            z-index: 2;
+            cursor: pointer;
+            transition: transform 0.3s;
+
+            &:hover {
+                transform: rotate(90deg);
+            }
+        }
+
+        .vp-link {
+            display: block;
+            width: 100%;
+        }
+
+        .vp-img {
+            width: 100%;
+            height: auto;
+            border-radius: (8/16rem);
+            display: block;
+        }
+
+        .vp-button {
+            font-size: (16/16rem);
+            font-weight: 700;
+            line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+            text-align: center;
+            text-decoration: none;
+            width: 100%;
+            padding: 0 (32/16rem);
+            box-sizing: border-box;
+            background-color: var(--primary);
+            color: var(--bodyTextColorWhite);
+            border-radius: (8/16rem);
+            display: block;
+            transition: background-color 0.3s;
+
+            &:hover {
+                background-color: #000;
+            }
+        }
+    }
+}
+
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode {
+        #voucher-popup .vp-box {
+            background-color: var(--medium);
+        }
+    }
+}

@@ -1808,3 +1808,107 @@ html {
     opacity: 0.8;
   }
 }
+/*-- -------------------------- -->
+<---    Gift Voucher Popup      -->
+<--- -------------------------- -*/
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #voucher-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 1500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  #voucher-popup[hidden] {
+    display: none;
+  }
+  #voucher-popup.vp-show {
+    opacity: 1;
+  }
+  #voucher-popup.vp-show .vp-box {
+    transform: translateY(0);
+  }
+  #voucher-popup .vp-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+  }
+  #voucher-popup .vp-box {
+    width: 100%;
+    max-width: 30rem;
+    max-height: calc(100vh - 2rem);
+    overflow: auto;
+    padding: 1rem;
+    background-color: #F8F5F1;
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 40px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+    transform: translateY(2rem);
+    transition: transform 0.3s;
+  }
+  #voucher-popup .vp-close {
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    background-color: #fff;
+    border: none;
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 8px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 2;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  #voucher-popup .vp-close:hover {
+    transform: rotate(90deg);
+  }
+  #voucher-popup .vp-link {
+    display: block;
+    width: 100%;
+  }
+  #voucher-popup .vp-img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    display: block;
+  }
+  #voucher-popup .vp-button {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+    padding: 0 2rem;
+    box-sizing: border-box;
+    background-color: var(--primary);
+    color: var(--bodyTextColorWhite);
+    border-radius: 0.5rem;
+    display: block;
+    transition: background-color 0.3s;
+  }
+  #voucher-popup .vp-button:hover {
+    background-color: #000;
+  }
+}
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+  body.dark-mode #voucher-popup .vp-box {
+    background-color: var(--medium);
+  }
+}
