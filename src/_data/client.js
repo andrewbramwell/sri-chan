@@ -5,6 +5,7 @@ module.exports = {
     "phoneFormatted": "07789 789765",
     "openingHours": "Mon-Sat: 10am-8pm",
     "onlineBooking": "https://srichanthaimassage.setmore.com/",
+    "giftVouchers": "https://sri-chan.europe.voucherstore.io/",
     "address": {
         "lineOne": "Unit 6C Duck Farm Court",
         "lineTwo": "Station Way W",
