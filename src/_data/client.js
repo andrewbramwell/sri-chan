@@ -1,5 +1,5 @@
 module.exports = {
-    "name": "Sri-Chan Thai Massage",
+    "name": "Sri Chan Thai Massage & Spa",
     "email": "srichanthaimassagebucks@gmail.com",
     "phoneForTel": "+447789789765",
     "phoneFormatted": "07789 789765",
@@ -27,7 +27,7 @@ module.exports = {
             "@context": "https://schema.org",
             "@type": "HealthAndBeautyBusiness",
             "@id": "https://sri-chan-thai-massage.co.uk/#business",
-            "name": "Sri-Chan Thai Massage",
+            "name": "Sri Chan Thai Massage & Spa",
             "image": "https://sri-chan-thai-massage.co.uk/assets/svgs/footer-logo.svg",
             "url": "https://sri-chan-thai-massage.co.uk",
             "telephone": "+447789789765",
@@ -50,12 +50,6 @@ module.exports = {
                     "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
                     "opens": "10:00",
                     "closes": "20:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "Sunday",
-                    "opens": "10:00",
-                    "closes": "19:00"
                 }
             ],
             "sameAs": [
@@ -68,7 +62,7 @@ module.exports = {
             "@type": "WebSite",
             "@id": "https://sri-chan-thai-massage.co.uk/#website",
             "url": "https://sri-chan-thai-massage.co.uk",
-            "name": "Sri-Chan Thai Massage",
+            "name": "Sri Chan Thai Massage & Spa",
             "publisher": {
                 "@id": "https://sri-chan-thai-massage.co.uk/#business"
             }
