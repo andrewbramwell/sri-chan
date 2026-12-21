@@ -3,7 +3,7 @@ module.exports = {
     "email": "srichanthaimassagebucks@gmail.com",
     "phoneForTel": "+447789789765",
     "phoneFormatted": "07789 789765",
-    "openingHours": "Mon-Sat: 10am-8pm",
+    "openingHours": "Mon-Sat: 10am-8pm, Sun: 10am-5pm",
     "onlineBooking": "https://srichanthaimassage.setmore.com/",
     "giftVouchers": "https://sri-chan.europe.voucherstore.io/",
     "address": {
@@ -50,6 +50,12 @@ module.exports = {
                     "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
                     "opens": "10:00",
                     "closes": "20:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Sunday"],
+                    "opens": "10:00",
+                    "closes": "17:00"
                 }
             ],
             "sameAs": [
